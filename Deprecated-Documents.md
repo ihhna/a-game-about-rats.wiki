@@ -1,0 +1,1 @@
+This is where we store design docs for scrapped features, characters, etc.
