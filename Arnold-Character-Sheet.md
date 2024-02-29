@@ -1,3 +1,5 @@
+![](https://media.discordapp.net/attachments/1026267993036042401/1212845649297670154/rn_image_picker_lib_temp_34822b71-d9bb-472a-b8d9-15cd379c5459.jpg?ex=65f35188&is=65e0dc88&hm=d6ab0b49aa8aa01852bd3245f2e1cb063d105a3a60b062b6e9094695abc61298&)
+
 **BASIC DESIGN**
 
 Arnold is a bigger guy, rotund, when not in work coveralls he is usually seen wearing a red t shirt and nothing else (players may have to suspend their disbelief on this one, may change to red shirt and sweatpants). He has an unusually cheery and clean disposition despite his Italian upbringing, and is usually very well kempt, clean face, no discernable "facial hair" (rats are furry by nature, didnt know how else to explain it).
