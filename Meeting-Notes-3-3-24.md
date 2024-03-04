@@ -1,0 +1,10 @@
+-game starts with arnold finding drugs, 
+-big choice is a torture sequence, arnold chooses to delve deeper by killing victim, or escape by letting him go
+-first task, steal drugs from compound, get caught by one guy, arnie knocks him out cold, taking his gun
+-comes back battered and bruised, but with product, dealer is surprised by this, tells arnold he'll "be hearing from me soon"
+-second task, deliver package to drug dealer crush, while fighting off rival gang members thinking its drugs, meet "stinky cheese"
+-get to crush, turns out its just a necklace, crush loves up on arnie, pissing off drug guy
+-third task, basic pickup, but its a trap, cops swarm area, arnie and cheese fight off and run
+-after escape, tell boss cops were called, boss uses it as excuse to get more from arnold
+-chapter 2: first task is to go fix a fight in an underground fight club, one guy is out, so arnold needs to fill in
+-instead of fixing fight, bet it all on arnie, arnie wins, level end.
